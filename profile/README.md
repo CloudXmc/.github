@@ -56,7 +56,6 @@ CloudXmc 由 **xWtree** 维护，面向 Minecraft Java Edition 开发插件、�
 | [CloudUnbreakable](https://github.com/CloudXmc/CloudUnbreakable) | 物品耐久与不可破坏控制。 |
 | [CloudHidePlayers](https://github.com/CloudXmc/CloudHidePlayers) | 隐藏服务器列表人数和悬浮玩家名单。 |
 | [CloudSpawnControl](https://github.com/CloudXmc/CloudSpawnControl) | 区域刷怪、AI 间隔与实体数量控制。 |
-Fabric 版本的 JAR 与反编译源码归档。 |
 
 ## 开发约定
 
